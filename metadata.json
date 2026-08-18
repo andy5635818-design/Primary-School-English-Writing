@@ -1,0 +1,6 @@
+{
+  "name": "English Writing Assistant",
+  "description": "A tool that generates Chinese stories from English vocabulary for students to practice writing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
